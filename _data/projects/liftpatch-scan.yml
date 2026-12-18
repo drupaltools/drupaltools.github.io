@@ -1,0 +1,20 @@
+name: Liftpatch Scan
+year_created: 2026
+source: https://github.com/beingRealFrank/liftpatch-scan
+homepage: https://beingrealfrank.github.io/liftpatch/
+docs:
+logo:
+
+description: "Reads your composer.lock and reports which contrib projects support Drupal 11, which version to move to, and which block the upgrade. Runs locally or as a GitHub Action; nothing is uploaded."
+
+requires:
+  - composer
+drupal_versions:
+  - 10
+  - 11
+category:
+  - development
+  - cli
+  - ci
+  - deprecated
+similar:
